@@ -1,0 +1,16 @@
+.title {
+    width: 700px;
+    height: 500px;
+    border: 2px solid blue;
+    background-color: blue;
+    cursor: pointer;
+    transition: transform 0.25s ease, 0.3s;
+    box-shadow: 0 0 40px black;
+    margin: 0 auto;
+    margin-top: 50px;
+
+}
+
+.title:hover {
+    transform: translateY(-6px) scale(1.05);
+}
